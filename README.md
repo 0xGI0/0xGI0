@@ -10,7 +10,7 @@
 about_me:
   name: "Georgios Tertlidis"
   role: "IT Administrator & Web Developer"
-  location: "Esslingen am Neckar, Germany"
+  location: "Stuttgart, Germany"
   languages: ["🇩🇪", "🇬🇷", "🇬🇧"]
   description:
     - "🖥️ 5+ years running the IT infrastructure of a retail company"
