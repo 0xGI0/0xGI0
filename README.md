@@ -98,11 +98,11 @@ about_me:
 
 <div>
 
-![](https://stats1-three.vercel.app/api/cards/profile-details?username=0xGI0&theme=tokyonight)
-![](https://stats1-three.vercel.app/api/cards/repos-per-language?username=0xGI0&theme=tokyonight)
-![](https://stats1-three.vercel.app/api/cards/most-commit-language?username=0xGI0&theme=tokyonight)
-![](https://stats1-three.vercel.app/api/cards/stats?username=0xGI0&theme=tokyonight)
-![](https://stats1-three.vercel.app/api/cards/productive-time?username=0xGI0&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0xGI0&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0xGI0&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=0xGI0&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0xGI0&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=0xGI0&theme=tokyonight)
 
 </div>
 
