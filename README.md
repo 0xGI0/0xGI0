@@ -1,61 +1,46 @@
-# Hallo, ich bin Georgios
+<div align="center">
+  <img src="https://raw.githubusercontent.com/0xGI0/0xGI0/main/header2.svg" alt="Hi, I'm 0xGI0!" />
+</div>
 
-Ich habe über fünf Jahre Erfahrung im **IT-Support** und betreue Windows- und Linux-Rechner sowie Server.
+## IT support · Windows & Linux · Open source
 
-Bei einem Rechnerwechsel baue ich den neuen PC zusammen, richte ihn ein und übernehme die Programme und Daten vom alten Gerät.
+I’ve spent over five years supporting people who use Windows and Linux at work. I troubleshoot hardware and software issues, set up workstations and help people move their applications and data to new machines. My background in electronics retail taught me how to explain a fix without assuming technical knowledge.
 
-Zu Hause nutze ich Fedora und beschäftige mich mit IT-Sicherheit, unter anderem in praktischen Übungen zu Active Directory.
+I build desktop tools in Python and test them across operating systems. I also work with virtual machines and have been studying IT security through hands-on labs since 2022.
 
-**Sprachen** · Deutsch, Griechisch und Englisch
+**Languages** · German, Greek and English
 
-## Meine Projekte
+### Selected projects
 
-### [PicConverter](https://github.com/0xGI0/PicConverter)
+| Project | What it does |
+| --- | --- |
+| [PicConverter](https://github.com/0xGI0/PicConverter) | Converts images and PDFs in batches, edits metadata and adds watermarks. Built with Python and Qt for Windows, Linux and macOS. |
+| [GitHub Follower Checker](https://github.com/0xGI0/GitHub-Follower-Checker) | Compares GitHub follower and following lists through the GitHub API. Offers a desktop interface, a command line and CSV export. |
+| [Stoa](https://github.com/0xGI0/stoa) | A multilingual reading app for works by Marcus Aurelius, Epictetus and Seneca with topic filters and saved passages. |
 
-Mit PicConverter kann ich zum Beispiel mehrere Scans zu einer PDF zusammenfügen oder einen ganzen Ordner mit Fotos für den E-Mail-Versand verkleinern.
+### Tools I use
 
-Das Programm läuft unter Windows, Linux und macOS und lässt sich auch über die Kommandozeile bedienen.
+- **Operating systems** · Windows 10 and 11, Fedora, Debian, Ubuntu
+- **Virtualization** · QEMU/KVM, VMware, VirtualBox
+- **Development** · Python, Qt, TypeScript, React, Git, GitHub Actions
 
-[Oberfläche ansehen](https://github.com/0xGI0/PicConverter/blob/main/screenshot.png) · [Downloads](https://github.com/0xGI0/PicConverter/releases) · [Dokumentation](https://github.com/0xGI0/PicConverter#readme)
+### 🧩 Miscellaneous
 
-### [Stoa](https://github.com/0xGI0/stoa)
-
-Stoa ist eine Lese-App für Texte von Marc Aurel, Epiktet und Seneca.
-
-Ich kann zwischen dem Original und der deutschen oder englischen Übersetzung wechseln und einzelne Passagen als Favoriten speichern.
-
-### [GitHub Follower Checker](https://github.com/0xGI0/GitHub-Follower-Checker)
-
-Das Tool zeigt mir, welchen Accounts ich auf GitHub folge und wer mir zurückfolgt.
-
-Einen Vergleich beider Listen kann ich als CSV exportieren.
+| Project | Description |
+|---|---|
+| 👁️ [`Profile Viewer`](https://github.com/0xGI0/profile-viewer) | Self-hosted, animated view counter badge for GitHub profiles — SVG, Vercel, Upstash Redis. |
+| 💎 [`mein-crypto-token`](https://github.com/0xGI0/mein-crypto-token) | ERC-20 token (QGIO) live on Polygon mainnet — Solidity, OpenZeppelin v5, Foundry tests & CI. |
 
 ---
 
-<details>
-<summary>English</summary>
+### 📬 Profiles & Platforms
 
-I have more than five years of experience in IT support, looking after Windows and Linux computers and servers.
+[![Hack The Box](https://badges-blue.vercel.app/badge/Hack_The_Box-9FEF00?style=plastic&logo=hackthebox&logoColor=1A472A&v=2)](https://app.hackthebox.com/users/1004159)
+[![TryHackMe](https://badges-blue.vercel.app/badge/TryHackMe-212C42?style=plastic&logo=tryhackme&logoColor=white&v=2)](https://tryhackme.com/p/0xGI0)
+[![LeetCode](https://badges-blue.vercel.app/badge/LeetCode-FFA116?style=plastic&logo=leetcode&logoColor=white&v=2)](https://leetcode.com/u/0xGI0/)
+[![Goodreads](https://badges-blue.vercel.app/badge/Goodreads-372213?style=plastic&logo=goodreads&logoColor=white&v=2)](https://www.goodreads.com/user/show/192287066-0xgi0)
+[![Monkeytype](https://badges-blue.vercel.app/badge/Monkeytype-000000?style=plastic&logo=monkeytype&logoColor=white&v=2)](https://monkeytype.com/profile/0xGI0)
 
-When a PC needs replacing, I assemble the new machine, set it up and move the user's applications and data across.
-
-I use Fedora at home and explore IT security in hands-on labs, including Windows and Active Directory.
-
-- [PicConverter](https://github.com/0xGI0/PicConverter/blob/main/README.en.md) combines scans into a PDF and resizes batches of photos on Windows, Linux and macOS.
-
-- [Stoa](https://github.com/0xGI0/stoa#english) lets readers explore Marcus Aurelius, Epictetus and Seneca in translation and in the original Greek or Latin.
-
-- [GitHub Follower Checker](https://github.com/0xGI0/GitHub-Follower-Checker/blob/main/README.en.md) compares GitHub follower and following lists and exports the results as CSV.
-
-</details>
-
-<details>
-<summary>Weitere Projekte und Profile</summary>
-
-[Profile Viewer](https://github.com/0xGI0/profile-viewer) · [QGIO](https://github.com/0xGI0/mein-crypto-token)
-
-[Hack The Box](https://app.hackthebox.com/users/1004159) · [TryHackMe](https://tryhackme.com/p/0xGI0) · [LeetCode](https://leetcode.com/u/0xGI0/) · [Goodreads](https://www.goodreads.com/user/show/192287066-0xgi0) · [Monkeytype](https://monkeytype.com/profile/0xGI0)
-
-[Discord](https://discord.com/users/1461690261804548250) · [Matrix](https://matrix.to/#/@0xgi0:matrix.org) · [PGP](https://github.com/0xgi0.gpg)
-
-</details>
+[![Discord](https://badges-blue.vercel.app/badge/0xGI0-5865F2?style=plastic&logo=discord&logoColor=white&v=2)](https://discord.com/users/1461690261804548250)
+[![Matrix](https://badges-blue.vercel.app/badge/Matrix-@0xgi0:matrix.org-000000?style=plastic&logo=matrix&logoColor=white&v=2)](https://matrix.to/#/@0xgi0:matrix.org)
+[![PGP Key](https://badges-blue.vercel.app/badge/PGP-F92AF40D80E85351-672FAE?style=plastic&logo=gnuprivacyguard&logoColor=white&v=3)](https://github.com/0xgi0.gpg)
