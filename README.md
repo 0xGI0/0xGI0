@@ -56,14 +56,6 @@ about_me:
 
 ---
 
-### 🎨 Experiments
-
-Creative front-end explorations — animation and interaction techniques.
-
-| Project | Description |
-|---|---|
-| 🌈 [`Playful Portfolio`]() | My developer portfolio — playful by design: cursor-tracking avatar eyes, click confetti, rainbow cursor, spiral-wipe theme transition. |
-| 🎨 [`Life in Motion`]() | My personal site — who I am and what I craft: hand-built WebGL shaders & GSAP motion. |
 
 ### 📱 Apps
 
