@@ -9,15 +9,15 @@
 ```yaml
 about_me:
   name: "G"
-  role: "IT Support & System Administration"
-  location: "Germany"
+  role: "IT Administrator & Web Developer"
+  location: " area, Germany"
   languages: ["🇩🇪", "🇬🇷", "🇬🇧"]
   description:
-    - "🖥️ 5+ years of part-time IT support in electronics retail"
-    - "🔐 Windows and Linux workstations, servers and virtual machines"
-    - "🌐 PC setup, data migration and remote support"
-    - "🛡️ Hands-on security labs since 2022, including Active Directory"
-    - "📚 Open-source projects include PicConverter and Stoa"
+    - "🖥️ 5+ years running the IT infrastructure of a retail company"
+    - "🔐 Linux, virtualization, networking, system hardening"
+    - "🌐 Founder of  – web development"
+    - "🛡️ Hands-on security training since 2022"
+    - "📚 Currently preparing: Microsoft AZ-900"
   contact:
     ask_me_anything:
       text: "💬 Ask me anything"
@@ -76,7 +76,7 @@ about_me:
 
 ### 🎯 Currently
 
-- 📘 Exploring IT security through labs and challenges on Hack The Box and TryHackMe.
+- 📘 Preparing 
 
 ---
 
