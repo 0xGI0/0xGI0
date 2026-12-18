@@ -8,16 +8,16 @@
 ---
 ```yaml
 about_me:
-  name: "G"
+  name: "Georgios Tertlidis"
   role: "IT Administrator & Web Developer"
-  location: " area, Germany"
+  location: "Esslingen am Neckar, Germany"
   languages: ["🇩🇪", "🇬🇷", "🇬🇧"]
   description:
     - "🖥️ 5+ years running the IT infrastructure of a retail company"
     - "🔐 Linux, virtualization, networking, system hardening"
-    - "🌐 Founder of  – web development"
+    - "🌐 Web development with React and Next.js"
     - "🛡️ Hands-on security training since 2022"
-    - "📚 Currently preparing: Microsoft AZ-900"
+    - "📚 I built Stoa, an app for reading the Stoics"
   contact:
     ask_me_anything:
       text: "💬 Ask me anything"
@@ -76,7 +76,7 @@ about_me:
 
 ### 🎯 Currently
 
-- 📘 Preparing 
+- 📘 Solving challenges on Hack The Box and working through rooms on TryHackMe.
 
 ---
 
