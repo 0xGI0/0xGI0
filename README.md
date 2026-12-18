@@ -56,13 +56,6 @@ about_me:
 
 ---
 
-### 💼 Work
-
-| Project | Description |
-|---|---|
-| 🏢 **[]()** | My web studio. Design and development of business websites — Next.js, React, GSAP. |
-| 👤 **[Portfolio]()** | Personal portfolio. |
-
 ### 🎨 Experiments
 
 Creative front-end explorations — animation and interaction techniques.
