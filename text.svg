@@ -23,49 +23,49 @@
         }
 
         @keyframes typing {
-          /* --- Web Developer --- */
+          /* --- Creative Technologist --- */
           0%   { content: ""; }
-          1.5% { content: "W"; }
-          3%   { content: "We"; }
-          4.5% { content: "Web"; }
-          6%   { content: "Web "; }
-          7.5% { content: "Web D"; }
-          9%   { content: "Web De"; }
-          10.5%{ content: "Web Dev"; }
-          12%  { content: "Web Deve"; }
-          13.5%{ content: "Web Devel"; }
-          15%  { content: "Web Develo"; }
-          16.5%{ content: "Web Develop"; }
-          18%  { content: "Web Develope"; }
-          19.5%{ content: "Web Developer"; }
-          19.5%, 32% { content: "Web Developer"; }
+          1.5% { content: "C"; }
+          3%   { content: "Cre"; }
+          4.5% { content: "Crea"; }
+          6%   { content: "Creati"; }
+          7.5% { content: "Creative"; }
+          9%   { content: "Creative "; }
+          10.5%{ content: "Creative Te"; }
+          12%  { content: "Creative Tec"; }
+          13.5%{ content: "Creative Techn"; }
+          15%  { content: "Creative Technol"; }
+          16.5%{ content: "Creative Technolo"; }
+          18%  { content: "Creative Technologi"; }
+          19.5%{ content: "Creative Technologist"; }
+          19.5%, 32% { content: "Creative Technologist"; }
 
-          /* --- IT-Admin --- */
+          /* --- AI Automation --- */
           33.3%{ content: ""; }
-          34.8%{ content: "I"; }
-          36.3%{ content: "IT"; }
-          37.8%{ content: "IT-"; }
-          39.3%{ content: "IT-A"; }
-          40.8%{ content: "IT-Ad"; }
-          42.3%{ content: "IT-Adm"; }
-          43.8%{ content: "IT-Admi"; }
-          45.3%{ content: "IT-Admin"; }
-          45.3%, 65% { content: "IT-Admin"; }
+          34.8%{ content: "A"; }
+          36.3%{ content: "AI "; }
+          37.8%{ content: "AI A"; }
+          39.3%{ content: "AI Aut"; }
+          40.8%{ content: "AI Autom"; }
+          42.3%{ content: "AI Automa"; }
+          43.8%{ content: "AI Automati"; }
+          45.3%{ content: "AI Automation"; }
+          45.3%, 65% { content: "AI Automation"; }
 
-          /* --- IT-Security --- */
+          /* --- IT Security --- */
           66.6%{ content: ""; }
           68%  { content: "I"; }
           69.5%{ content: "IT"; }
-          71%  { content: "IT-"; }
-          72.5%{ content: "IT-S"; }
-          74%  { content: "IT-Se"; }
-          75.5%{ content: "IT-Sec"; }
-          77%  { content: "IT-Secu"; }
-          78.5%{ content: "IT-Secur"; }
-          80%  { content: "IT-Securi"; }
-          81.5%{ content: "IT-Securit"; }
-          83%  { content: "IT-Security"; }
-          83%, 100% { content: "IT-Security"; }
+          71%  { content: "IT "; }
+          72.5%{ content: "IT S"; }
+          74%  { content: "IT Se"; }
+          75.5%{ content: "IT Sec"; }
+          77%  { content: "IT Secu"; }
+          78.5%{ content: "IT Secur"; }
+          80%  { content: "IT Securi"; }
+          81.5%{ content: "IT Securit"; }
+          83%  { content: "IT Security"; }
+          83%, 100% { content: "IT Security"; }
 
         .cursor {
           animation: blink 0.7s step-end infinite;

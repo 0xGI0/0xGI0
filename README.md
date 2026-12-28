@@ -9,14 +9,14 @@
 ```yaml
 about_me:
   name: "Georgios Tertlidis"
-  role: "IT Administrator & Web Developer"
+  role: "Creative Technologist · AI Automation · IT Security"
   location: "Stuttgart, Germany"
   languages: ["🇩🇪", "🇬🇷", "🇬🇧"]
   description:
-    - "🖥️ 5+ years running the IT infrastructure of a retail company"
-    - "🔐 Linux, virtualization, networking, system hardening"
-    - "🌐 Web development with React and Next.js"
-    - "🛡️ Hands-on security training since 2022"
+    - "🖥️ 5+ years in IT support and retail operations at Elektro Tertlidis"
+    - "🔐 Windows, Linux, networking, virtualization and system hardening"
+    - "🌐 I design websites and build n8n workflows at Feldspat Digital"
+    - "🛡️ I’ve studied cybersecurity since 2022, including HTB and THM labs"
     - "📚 I built Stoa, an app for reading the Stoics"
   contact:
     ask_me_anything:
@@ -76,7 +76,7 @@ about_me:
 
 ### 🎯 Currently
 
-- 📘 Solving challenges on Hack The Box and working through rooms on TryHackMe.
+- 📘 I use AI to create and edit videos for my own media projects.
 
 ---
 
