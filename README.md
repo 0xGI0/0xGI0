@@ -14,10 +14,10 @@ about_me:
   languages: ["🇩🇪", "🇬🇷", "🇬🇧"]
   description:
     - "🖥️ 5+ years in IT support and retail operations at Elektro Tertlidis"
-    - "🔐 Windows, Linux, networking, virtualization and system hardening"
-    - "🌐 I design websites and build n8n workflows at Feldspat Digital"
-    - "🛡️ I’ve studied cybersecurity since 2022, including HTB and THM labs"
-    - "📚 I built Stoa, an app for reading the Stoics"
+    - "🔐 I manage and secure IT systems, networks and virtual environments"
+    - "🌐 Feldspat Digital: web design, IT support, process automation and custom AI solutions"
+    - "🛡️ I’ve been studying cybersecurity independently since 2022"
+    - "🧰 I build and share open-source tools and apps"
   contact:
     ask_me_anything:
       text: "💬 Ask me anything"
