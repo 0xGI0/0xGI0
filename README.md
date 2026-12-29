@@ -13,9 +13,10 @@ about_me:
   location: "Stuttgart, Germany"
   languages: ["🇩🇪", "🇬🇷", "🇬🇧"]
   description:
-    - "🖥️ 5+ years in IT support and retail operations at Elektro Tertlidis"
+    - "🖥️ 5+ years in IT support and retail operations"
     - "🔐 I manage and secure IT systems, networks and virtual environments"
-    - "🌐 Feldspat Digital: web design, IT support, process automation and custom AI solutions"
+    - "🌐 I design websites, automate business processes and build custom AI solutions"
+    - "🎬 I use AI to create digital content and produce videos"
     - "🛡️ I’ve been studying cybersecurity independently since 2022"
     - "🧰 I build and share open-source tools and apps"
   contact:
