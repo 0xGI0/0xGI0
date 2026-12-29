@@ -14,11 +14,11 @@ about_me:
   languages: ["🇩🇪", "🇬🇷", "🇬🇧"]
   description:
     - "🖥️ 5+ years in IT support and retail operations"
-    - "🔐 I manage and secure IT systems, networks and virtual environments"
-    - "🌐 I design websites, automate business processes and build custom AI solutions"
-    - "🎬 I use AI to create digital content and produce videos"
-    - "🛡️ I’ve been studying cybersecurity independently since 2022"
-    - "🧰 I build and share open-source tools and apps"
+    - "🔐 System administration, networking, virtualization and IT security"
+    - "🌐 Web design, business process automation and custom AI solutions"
+    - "🎬 AI-assisted content creation and video production"
+    - "🛡️ Cybersecurity self-study since 2022"
+    - "🧰 Development of open-source tools and apps"
   contact:
     ask_me_anything:
       text: "💬 Ask me anything"
